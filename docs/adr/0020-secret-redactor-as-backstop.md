@@ -7,7 +7,7 @@ Accepted (2026-11-09).
 
 Secrets leak through many paths: a crash report that prints the `Authorization` header, a log line that stringifies an exception carrying the request body, an "export logs" UI that dumps `logcat` straight to a file the user shares. Each new feature is a new chance to accidentally include a key in free-form text.
 
-The schema-level exclusions in [`ConfigBackup`](../core/ConfigBackup.kt) and [`DiagnosticsBundle`](../core/DiagnosticsBundle.kt) prevent the deliberate export paths from carrying secrets. They don't catch the accidental ones.
+The schema-level exclusions in [`ConfigBackup`](https://github.com/A-Hackers-Guide/QuestClassic/blob/main/app/src/main/kotlin/io/github/questclassic/app/core/ConfigBackup.kt) and [`DiagnosticsBundle`](https://github.com/A-Hackers-Guide/QuestClassic/blob/main/app/src/main/kotlin/io/github/questclassic/app/core/DiagnosticsBundle.kt) prevent the deliberate export paths from carrying secrets. They don't catch the accidental ones.
 
 ## Decision
 

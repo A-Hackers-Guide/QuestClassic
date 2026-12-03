@@ -5,7 +5,7 @@ Accepted (2026-11-09).
 
 ## Context
 
-Android's clipboard is cross-app. Any app that listens for `CLIP_CHANGED` sees what we wrote. Every "Copy to clipboard" button in the app is a potential leak if the copied text contains an API key, a JWT, or an `Authorization` header — the schema-level exclusions in [ConfigBackup](0017-config-backup-excludes-keys.md) and [DiagnosticsBundle](../core/DiagnosticsBundle.kt) protect the exports, but there's no equivalent for a random "Copy" button.
+Android's clipboard is cross-app. Any app that listens for `CLIP_CHANGED` sees what we wrote. Every "Copy to clipboard" button in the app is a potential leak if the copied text contains an API key, a JWT, or an `Authorization` header — the schema-level exclusions in [ConfigBackup](0017-config-backup-excludes-keys.md) and [DiagnosticsBundle](https://github.com/A-Hackers-Guide/QuestClassic/blob/main/app/src/main/kotlin/io/github/questclassic/app/core/DiagnosticsBundle.kt) protect the exports, but there's no equivalent for a random "Copy" button.
 
 ## Decision
 
